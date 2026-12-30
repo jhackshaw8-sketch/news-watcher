@@ -1,104 +1,5 @@
 [
  {
-  "date": "2026-12-27T02:49:36.122469+00:00",
-  "topic": "Apple News",
-  "score": 5,
-  "category": "update",
-  "headline": "Belkin Launches New Semi-Solid-State Batteries for iPhone",
-  "summary": "Belkin has released two new semi-solid-state power banks designed for iPhones, featuring a lighter build and USB-C connectivity.",
-  "verified": "official",
-  "source": "9to5Mac",
-  "link": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/"
- },
- {
-  "date": "2026-12-27T02:49:36.122469+00:00",
-  "topic": "Cars",
-  "score": 6,
-  "category": "update",
-  "headline": "Fixing the Bugatti Chiron Misfire! \ud83c\udfce\ufe0f\ud83d\udd27",
-  "summary": "Mat Armstrong works on diagnosing and fixing a misfiring Bugatti Chiron Pur Sport in Miami.",
-  "verified": "official",
-  "source": "Mat Armstrong MK2",
-  "link": "https://www.youtube.com/watch?v=ONW_kK7b_ts"
- },
- {
-  "date": "2026-12-27T02:49:36.122469+00:00",
-  "topic": "Cars",
-  "score": 9,
-  "category": "launch",
-  "headline": "2027 Mercedes-Benz GLE 580 Unleashed with V8 Power! \ud83c\udf1f\ud83d\ude99",
-  "summary": "The 2027 Mercedes-Benz GLE 580 debuts with a 4.0-liter twin-turbo V8, mild-hybrid assistance, and 530 horsepower.",
-  "verified": "official",
-  "source": "TheTopher",
-  "link": "https://www.youtube.com/watch?v=v64sWvaFMGU"
- },
- {
-  "date": "2026-12-27T02:49:36.122469+00:00",
-  "topic": "Movies",
-  "score": 8,
-  "category": "launch",
-  "headline": "Squid Game Spin-Off Sets Official January Release Date",
-  "summary": "Netflix officially announces a late January premiere date for the upcoming Squid Game spin-off series.",
-  "verified": "official",
-  "source": "Collider",
-  "link": "https://collider.com/squid-game-the-vip-challenge-netflix-premiere-date-january-2027/"
- },
- {
-  "date": "2026-12-27T02:49:36.122469+00:00",
-  "topic": "Movies",
-  "score": 8,
-  "category": "launch",
-  "headline": "Ted Animated Series Officially Debuts on Peacock",
-  "summary": "Seth MacFarlane's Ted: The Animated Series has officially been released for streaming on Peacock.",
-  "verified": "official",
-  "source": "Collider",
-  "link": "https://collider.com/ted-the-animated-series-streaming-peacock-december-2026/"
- },
- {
-  "date": "2026-12-27T02:49:36.122469+00:00",
-  "topic": "Movies",
-  "score": 7,
-  "category": "update",
-  "headline": "Poirot Star David Suchet Joins BBC's Ludwig",
-  "summary": "David Suchet, famous for playing Hercule Poirot, is officially joining the cast of the BBC series Ludwig.",
-  "verified": "official",
-  "source": "Collider",
-  "link": "https://collider.com/david-suchet-ludwig-christmas-special-britbox/"
- },
- {
-  "date": "2026-12-27T02:49:36.122469+00:00",
-  "topic": "Movies",
-  "score": 5,
-  "category": "business",
-  "headline": "The Menu Leaves Netflix Streaming Catalog",
-  "summary": "Anya Taylor-Joy's dark horror comedy film The Menu is officially leaving the Netflix streaming library.",
-  "verified": "official",
-  "source": "Collider",
-  "link": "https://collider.com/anya-taylor-joy-the-menu-leaving-netflix-january-1-2027/"
- },
- {
-  "date": "2026-12-27T02:49:36.122469+00:00",
-  "topic": "Events",
-  "score": 6,
-  "category": "update",
-  "headline": "HBO's Harry Potter Series Debuts to Divided Critical Reception",
-  "summary": "HBO's highly anticipated Harry Potter series premiered its first two episodes on Christmas Day to mixed reviews from critics.",
-  "verified": "official",
-  "source": "Variety",
-  "link": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/"
- },
- {
-  "date": "2026-12-27T02:49:36.122469+00:00",
-  "topic": "Events",
-  "score": 5,
-  "category": "rumor",
-  "headline": "RDJ Teases Potential Characters for Avengers: Secret Wars",
-  "summary": "Robert Downey Jr. reportedly shared a wishlist of Marvel characters he wants to see featured in Avengers: Secret Wars.",
-  "verified": "unconfirmed",
-  "source": "ScreenRant",
-  "link": "https://screenrant.com/every-marvel-character-teased-for-avengers-secret-wars-by-rdj-christmas-wishlist-ranked/"
- },
- {
   "date": "2026-12-27T10:03:07.996131+00:00",
   "topic": "Apple News",
   "score": 6,
@@ -4596,5 +4497,203 @@
   "verified": "official",
   "source": "Variety",
   "link": "https://variety.com/2026/biz/news/siriusxm-annual-toast-to-the-hosts-podcasting-brunch-1236985396/"
+ },
+ {
+  "date": "2026-12-30T07:07:49.081871+00:00",
+  "topic": "Gaming News",
+  "score": 6,
+  "category": "update",
+  "headline": "Marathon Gets PvE Update",
+  "summary": "Bungie is updating Marathon's Cryo Archive with PvE elements following a community player resurgence.",
+  "verified": "official",
+  "source": "Eurogamer",
+  "link": "https://www.eurogamer.net/marathon-cryo-archive-pve-expedition"
+ },
+ {
+  "date": "2026-12-30T07:07:49.081871+00:00",
+  "topic": "Gaming News",
+  "score": 6,
+  "category": "launch",
+  "headline": "Pragmata Devs Discuss Delays",
+  "summary": "Capcom reveals that brutal early player feedback contributed to the multiple delays for Pragmata.",
+  "verified": "official",
+  "source": "Eurogamer",
+  "link": "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback"
+ },
+ {
+  "date": "2026-12-30T07:07:49.081871+00:00",
+  "topic": "Gaming News",
+  "score": 9,
+  "category": "launch",
+  "headline": "Path of Exile 2 Launches Strong",
+  "summary": "Path of Exile 2 has successfully launched its 1.0 version, shattering records by hitting nearly 1 million concurrent players.",
+  "verified": "official",
+  "source": "Eurogamer",
+  "link": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam"
+ },
+ {
+  "date": "2026-12-30T07:07:49.081871+00:00",
+  "topic": "Gaming News",
+  "score": 7,
+  "category": "rumor",
+  "headline": "KOTOR Remake Game Pass Status",
+  "summary": "Saber Interactive clarifies that the Star Wars Knights of the Old Republic remake has no Day One Game Pass deal despite leaked trailers.",
+  "verified": "reliable_reporter",
+  "source": "Eurogamer",
+  "link": "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet"
+ },
+ {
+  "date": "2026-12-30T07:07:49.081871+00:00",
+  "topic": "Gaming News",
+  "score": 7,
+  "category": "update",
+  "headline": "Halo Campaign Evolved Update",
+  "summary": "Halo: Campaign Evolved is receiving a Firefight mode update amidst a turbulent time for the franchise.",
+  "verified": "official",
+  "source": "Eurogamer",
+  "link": "https://www.eurogamer.net/halo-campaign-firefight-update-release-date"
+ },
+ {
+  "date": "2026-12-30T07:07:49.081871+00:00",
+  "topic": "Gaming News",
+  "score": 7,
+  "category": "business",
+  "headline": "Escape from Tarkov Downtime",
+  "summary": "Escape from Tarkov is currently offline and unplayable after its sudden server maintenance was extended indefinitely.",
+  "verified": "official",
+  "source": "Eurogamer",
+  "link": "https://www.eurogamer.net/escape-from-tarkov-servers-down-indefinitely"
+ },
+ {
+  "date": "2026-12-30T07:07:49.081871+00:00",
+  "topic": "Cars",
+  "score": 8,
+  "category": "business",
+  "headline": "Tesla's Strict Cybercab Resale Rules Threaten $50k Fine \ud83d\udeab\ud83d\ude97",
+  "summary": "Tesla's strict new order agreement threatens Cybercab owners with a $50,000 fine if they attempt to resell the vehicle.",
+  "verified": "official",
+  "source": "Carscoops",
+  "link": "https://www.carscoops.com/2359696/tesla-cybercab-resale-ban/"
+ },
+ {
+  "date": "2026-12-30T07:07:49.081871+00:00",
+  "topic": "Cars",
+  "score": 8,
+  "category": "legal",
+  "headline": "NHTSA Expands Probe Into Tesla Door Handle Failures \ud83d\udd0d\ud83d\udeaa",
+  "summary": "The NHTSA has expanded its engineering analysis to an investigation covering nearly every Tesla model due to potential electronic door handle failures following 12-volt power losses.",
+  "verified": "official",
+  "source": "Motor1",
+  "link": "https://www.motor1.com/news/820390/tesla-door-handle-probe-models/"
+ },
+ {
+  "date": "2026-12-30T07:07:49.081871+00:00",
+  "topic": "Cars",
+  "score": 6,
+  "category": "other",
+  "headline": "Wild Purple And Pink Porsche 911 S/T Sells For $800k \ud83d\udcb8\ud83d\udc9c",
+  "summary": "A uniquely-spec'd Porsche 911 S/T finished in Ultraviolet and Ruby Star fetched nearly $800,000 at auction, proving loud colors remain popular with collectors.",
+  "verified": "reliable_reporter",
+  "source": "Carscoops",
+  "link": "https://www.carscoops.com/2359624/purple-porsche-911-s-t-bat-auction/"
+ },
+ {
+  "date": "2026-12-30T07:07:49.081871+00:00",
+  "topic": "Movies",
+  "score": 8,
+  "category": "business",
+  "headline": "Marvel Studios Creates Official Canon Map Database",
+  "summary": "Marvel Studios is developing an internal 'canon map' database to help MCU screenwriters track the franchise's extensive lore.",
+  "verified": "official",
+  "source": "Variety Film",
+  "link": "https://variety.com/2026/film/news/marvel-developing-story-database-screenwriters-franchise-1236985873/"
+ },
+ {
+  "date": "2026-12-30T07:07:49.081871+00:00",
+  "topic": "Movies",
+  "score": 7,
+  "category": "launch",
+  "headline": "Robert Pattinson's 'The Take' Sets Netflix Date",
+  "summary": "Robert Pattinson and Denzel Washington's thriller 'The Take' sets a Netflix release date for January 15, 2027.",
+  "verified": "official",
+  "source": "Collider",
+  "link": "https://collider.com/robert-pattinson-thriller-the-take-release-date-netflix-january-2027/"
+ },
+ {
+  "date": "2026-12-30T07:07:49.081871+00:00",
+  "topic": "Movies",
+  "score": 5,
+  "category": "launch",
+  "headline": "Robert Pattinson's Divisive 2026 Film Hits Streaming",
+  "summary": "Robert Pattinson's most divisive performance of 2026 makes its way to streaming on HBO Max in the new year.",
+  "verified": "official",
+  "source": "Collider",
+  "link": "https://collider.com/robert-pattinson-primetime-streaming-hbo-max-january-2027/"
+ },
+ {
+  "date": "2026-12-30T07:07:49.081871+00:00",
+  "topic": "Movies",
+  "score": 6,
+  "category": "launch",
+  "headline": "David Leitch's Thriller Sets Physical Release",
+  "summary": "David Leitch's crime thriller 'How to Rob a Bank' secures a new physical release date for early 2027.",
+  "verified": "official",
+  "source": "Collider",
+  "link": "https://collider.com/david-leitch-how-to-rob-a-bank-blu-ray-release-date-january-2027/"
+ },
+ {
+  "date": "2026-12-30T07:07:49.081871+00:00",
+  "topic": "Movies",
+  "score": 5,
+  "category": "update",
+  "headline": "'Mayfair Witches' Becomes Streaming Hit",
+  "summary": "Alexandra Daddario's fantasy series 'Mayfair Witches' hits No. 1 on streaming ahead of its season return.",
+  "verified": "official",
+  "source": "Collider",
+  "link": "https://collider.com/alexandra-daddario-mayfair-witches-streaming-success-amc-plus-december-2026/"
+ },
+ {
+  "date": "2026-12-30T07:07:49.081871+00:00",
+  "topic": "Events",
+  "score": 5,
+  "category": "business",
+  "headline": "Broadway Sees Bountiful Christmas Week Grosses",
+  "summary": "Broadway experienced a successful Christmas week with total grosses jumping 12% to over $56 million, led by Hamilton.",
+  "verified": "official",
+  "source": "Deadline",
+  "link": "https://deadline.com/2026/12/broadway-box-office-december-27-2026-1237259724/"
+ },
+ {
+  "date": "2026-12-30T07:07:49.081871+00:00",
+  "topic": "Events",
+  "score": 6,
+  "category": "update",
+  "headline": "Controversial Mech Game Shutting Down in 2027",
+  "summary": "A controversial free-to-play mech game on PlayStation and Steam is scheduled to be pulled offline in Spring 2027.",
+  "verified": "official",
+  "source": "ScreenRant",
+  "link": "https://screenrant.com/playstation-steam-gundam-game-offline-spring-2027/"
+ },
+ {
+  "date": "2026-12-30T07:07:49.081871+00:00",
+  "topic": "Events",
+  "score": 5,
+  "category": "launch",
+  "headline": "Nick Cannon's Reality Show Tops Netflix Charts",
+  "summary": "Nick Cannon's reality series 'Raising The Cannons' has become Netflix's biggest new reality show of 2026.",
+  "verified": "official",
+  "source": "Deadline",
+  "link": "https://deadline.com/2026/12/raising-the-cannons-netflix-biggest-new-reality-show-2026-1237259729/"
+ },
+ {
+  "date": "2026-12-30T07:07:49.081871+00:00",
+  "topic": "Events",
+  "score": 5,
+  "category": "update",
+  "headline": "Xbox Game Pass Removing Final Fantasy and Mana Titles",
+  "summary": "Xbox Game Pass is removing four Square Enix JRPGs, including classic Final Fantasy titles, on December 31.",
+  "verified": "official",
+  "source": "ScreenRant",
+  "link": "https://screenrant.com/xbox-game-pass-losing-4-square-enix-games-december-31/"
  }
 ]
